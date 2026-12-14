@@ -8,7 +8,10 @@ Choose your own model and run it locally with [oMLX](https://docs.openinline.dev
 
 ## Models
 
-Browse our [Hugging Face collections](https://huggingface.co/OpenInline/collections) for the 1.5B release and 7B release candidate of our Qwen2.5-Coder models for Go autocomplete. Each collection includes a LoRA adapter and standalone models in MLX and GGUF formats.
+- **Go autocomplete** · Start with [Go FIM 1.5B](https://huggingface.co/collections/OpenInline/openinline-go-fim-15b-6b1d998a0118c08cae07283f) or try the [7B release candidate](https://huggingface.co/collections/OpenInline/openinline-go-fim-7b-6b1dde33d5c4f52b0228a924).
+- **English documentation, notes and reports** · Try [Markdown FIM 7B v0.1.0-rc1](https://huggingface.co/collections/OpenInline/openinline-markdown-fim-7b-6b20529447368bb50a6228ff) as a [separate writing model](https://docs.openinline.dev/configuration/#use-a-different-model-for-writing). Check suggested facts, especially when the document leaves a question unanswered.
+
+Each collection includes a LoRA for the matching Qwen2.5-Coder Base and standalone MLX, GGUF and BF16 models.
 
 ## Datasets
 
