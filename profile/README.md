@@ -16,7 +16,7 @@ Each collection includes a LoRA for the matching Qwen2.5-Coder Base and standalo
 ## Datasets
 
 - [OpenInline FIM](https://huggingface.co/datasets/OpenInline/OpenInline-FIM) provides 287,211 natural insertions across seven languages in the `all` configuration. The default includes 283,282.
-- [Markdown Decisions](https://huggingface.co/datasets/OpenInline/Markdown-Decisions) contains 3,456 fictional examples for studying when to complete a fact and when to stay silent. The [R4-public guide](https://github.com/OpenInline/training/blob/main/docs/r4-public.md) combines both datasets into two matched studies.
+- [Markdown Decisions](https://huggingface.co/datasets/OpenInline/Markdown-Decisions) contains 3,456 fictional examples for studying when to complete a fact and when to stay silent. The [R4-public guide](https://github.com/OpenInline/training/blob/main/docs/training/recipes/markdown-r4.md) combines both datasets into two matched studies.
 
 ## Repositories
 
